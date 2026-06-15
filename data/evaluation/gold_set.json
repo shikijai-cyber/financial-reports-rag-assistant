@@ -1,0 +1,74 @@
+[
+  {
+    "id": "q1",
+    "query_type": "simple_fact",
+    "question": "What is Fidelity's base case for 2024?",
+    "expected_answer": "Fidelity's base case for 2024 is a cyclical recession.",
+    "expected_document": "Fidelity International Outlook 2024",
+    "expected_pages": [5, 6, 9],
+    "filters": {"publisher": "Fidelity"}
+  },
+  {
+    "id": "q2",
+    "query_type": "simple_fact",
+    "question": "What does Vanguard mean by a return to sound money?",
+    "expected_answer": "Vanguard says higher interest rates are here to stay and that rates should settle above the post-2008 era, supporting a return to sound money.",
+    "expected_document": "Vanguard Outlook 2024",
+    "expected_pages": [1, 3, 8],
+    "filters": {"publisher": "Vanguard"}
+  },
+  {
+    "id": "q3",
+    "query_type": "deep_context",
+    "question": "What is BlackRock's view on the 2024 macro regime and portfolio management?",
+    "expected_answer": "BlackRock frames the environment as a new macro regime with structurally higher rates, more volatility and dispersion, requiring investors to manage macro risk and take a more active approach to portfolio outcomes.",
+    "expected_document": "BlackRock 2024 Global Outlook",
+    "expected_pages": [2, 5, 6],
+    "filters": {"publisher": "BlackRock"}
+  },
+  {
+    "id": "q4",
+    "query_type": "simple_fact",
+    "question": "What is PIMCO's view on bonds in the 2024 outlook?",
+    "expected_answer": "PIMCO argues that bonds offer attractive yields and resilience across a range of economic outcomes.",
+    "expected_document": "PIMCO_Cyclical_Outlook_Wilding_Balls_Jan2024",
+    "expected_pages": [1, 8],
+    "filters": {"publisher": "PIMCO"}
+  },
+  {
+    "id": "q5",
+    "query_type": "cross_document",
+    "question": "Which outlook discusses cyclical recession as a scenario?",
+    "expected_answer": "Fidelity International Outlook 2024 discusses cyclical recession as a scenario and as its base case for 2024.",
+    "expected_document": "Fidelity International Outlook 2024",
+    "expected_pages": [2, 5, 6, 9],
+    "filters": {}
+  },
+  {
+    "id": "q6",
+    "query_type": "exact_term",
+    "question": "Which document says bonds are back?",
+    "expected_answer": "Vanguard Outlook 2024 says bonds are back after global bond markets repriced significantly during the transition to higher rates.",
+    "expected_document": "Vanguard Outlook 2024",
+    "expected_pages": [1, 4, 17],
+    "filters": {}
+  },
+  {
+    "id": "q7",
+    "query_type": "ambiguous",
+    "question": "What do the outlooks say about soft landing risks?",
+    "expected_answer": "The documents discuss soft landing as an optimistic market scenario, but BlackRock and PIMCO warn that recession and higher-rate risks remain, while Fidelity assigns soft landing as one scenario rather than its base case.",
+    "expected_document": "Fidelity International Outlook 2024",
+    "expected_pages": [5, 7, 9, 14, 15],
+    "filters": {}
+  },
+  {
+    "id": "q8",
+    "query_type": "deep_context",
+    "question": "When does PIMCO expect developed-market central banks to begin cutting rates?",
+    "expected_answer": "PIMCO expects developed-market central banks to start cutting rates closer to the middle of 2024, with the Fed potentially a little earlier and Japan remaining an exception.",
+    "expected_document": "PIMCO_Cyclical_Outlook_Wilding_Balls_Jan2024",
+    "expected_pages": [5, 7],
+    "filters": {"publisher": "PIMCO"}
+  }
+]
